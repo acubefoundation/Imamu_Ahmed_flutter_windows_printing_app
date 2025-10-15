@@ -20,7 +20,7 @@ class PrinterService {
         ...'Hello from Flutter Desktop!\n'.codeUnits,
         ...'-------------------------\n'.codeUnits,
         ...'Thank you!\n\n\n'.codeUnits,
-        0x1D, 0x56, 0x41, 0x10 // Cut (may be ignored by some printers)
+        0x1D, 0x56, 0x41, 0x10, // Cut (may be ignored by some printers)
       ];
       final written = port.write(Uint8List.fromList(commands));
       if (written != commands.length) {

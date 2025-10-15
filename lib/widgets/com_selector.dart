@@ -21,10 +21,7 @@ class ComSelector extends StatelessWidget {
       ),
       value: selectedPort,
       items: ports
-          .map((port) => DropdownMenuItem(
-                value: port,
-                child: Text(port),
-              ))
+          .map((port) => DropdownMenuItem(value: port, child: Text(port)))
           .toList(),
       onChanged: onChanged,
     );

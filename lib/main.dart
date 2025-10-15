@@ -130,7 +130,9 @@ class _PrinterHomePageState extends State<PrinterHomePage> {
                       minimumSize: const Size(0, 48),
                       textStyle: const TextStyle(fontSize: 18),
                     ),
-                    onPressed: _loading || _selectedPort == null ? null : _printTest,
+                    onPressed: _loading || _selectedPort == null
+                        ? null
+                        : _printTest,
                   ),
                   if (_loading) ...[
                     const SizedBox(height: 16),
@@ -142,7 +144,10 @@ class _PrinterHomePageState extends State<PrinterHomePage> {
                   ],
                   if (_success != null) ...[
                     const SizedBox(height: 16),
-                    Text(_success!, style: const TextStyle(color: Colors.green)),
+                    Text(
+                      _success!,
+                      style: const TextStyle(color: Colors.green),
+                    ),
                   ],
                   const SizedBox(height: 8),
                   TextButton(
